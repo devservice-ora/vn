@@ -24,21 +24,21 @@ The files are structured chronologically and categorized by their publication co
 #### 2014
 *   [**Uy Tín**](https://github.com/devservice-ora/vn/blob/main/2014-4-Uy%20Tin-Uy%20Tin.pdf) — *Uy Tín* (Prestige / Credibility) - April 2014
 *   [**Cách Ăn Mặc Khi Tham Dự Thánh Lễ**](https://github.com/devservice-ora/vn/blob/main/2014-6-BTU-Cach%20An%20Mac%20Khi%20Tham%20Du%20Thanh%20Le.pdf) — *Cách Ăn Mặc Khi Tham Dự Thánh Lễ* (How to Dress When Attending Mass) - June 2014
-*   [**Đi Trợ Tá**](https://github.com/devservice-ora/vn/blob/main/2014-9-BTU-Di%20Tro%20Ta.pdf) — *Đi Trợ Tá* (Going as an Assistant / Helper) - September 2014
+*   [**Đi Trợ Tá**](https://github.com/devservice-ora/vn/blob/main/2014-9-BTU-Di%20Tro%20Ta.pdf) — *Đi Trợ Tá* (Quest In The Role Of A Servant) - September 2014
 *   [**Ngày Tuyệt Vời Nhất Của Năm**](https://github.com/devservice-ora/vn/blob/main/2014-12-BTU-Ngay%20Tuyet%20Voi%20Nhat%20Cua%20Nam.pdf) — *Ngày Tuyệt Vời Nhất Của Năm* (The Best Day of the Year) - December 2014
-*   [**Một Chuyến Đi**](https://github.com/devservice-ora/vn/blob/main/2014-KY25-Mot%20Chuyen%20Di.pdf) — *Một Chuyến Đi* (A Journey / Trip - 25th Anniversary Issue) - 2014
+*   [**Một Chuyến Đi**](https://github.com/devservice-ora/vn/blob/main/2014-KY25-Mot%20Chuyen%20Di.pdf) — *Một Chuyến Đi* (A Journey - 25th Anniversary Issue) - 2014
 *   [**My Mother's Last Article: Đức Tin Trong Biến Cố Cuộc Đời**](https://github.com/devservice-ora/vn/blob/main/2014-KY25-My%20Mother%20Last%20Article-Duc%20Tin%20Trong%20Bien%20Co%20Cuoc%20Doi.pdf) — *My Mother's Last Article: Đức Tin Trong Biến Cố Cuộc Đời* (Faith Amidst Life's Overwhelming Events - 25th Anniversary Issue) - 2014
 
 #### 2015
 *   [**Dòng Dõi Thánh**](https://github.com/devservice-ora/vn/blob/main/2015-2-BTU-Dong%20Doi%20Thanh.pdf) — *Dòng Dõi Thánh* (Holy Lineage) - February 2015
 *   [**Ăn Mặc Chỉnh Tề Khi Tham Dự Thánh Lễ**](https://github.com/devservice-ora/vn/blob/main/2015-6-BTU-An%20Mac%20Chinh%20Te%20Khi%20Tam%20Du%20Thanh%20Le.pdf) — *Ăn Mặc Chỉnh Tề Khi Tham Dự Thánh Lễ* (Dressing Properly When Attending Mass) - June 2015
-*   [**Xây Dựng Đạo Đức Cá Nhân**](https://github.com/devservice-ora/vn/blob/main/2015-9-BTU-Xay%20Dung%20Dao%20Duc%20Ca%20Nhan.pdf) — *Xây Dựng Đạo Đức Cá Nhân* (Building Personal Morality) - September 2015
+*   [**Xây Dựng Đạo Đức Cá Nhân**](https://github.com/devservice-ora/vn/blob/main/2015-9-BTU-Xay%20Dung%20Dao%20Duc%20Ca%20Nhan.pdf) — *Xây Dựng Đạo Đức Cá Nhân* (Building Personal Ethics) - September 2015
 
 #### 2017
 *   [**Lần Cuối Gặp Bạn**](https://github.com/devservice-ora/vn/blob/main/2017-6-Nguyen%20Thi%20Vai-Lan%20Cuoi%20Gap%20Ban.pdf) — *Nguyễn Thị Mai: Lần Cuối Gặp Bạn* (The Last Time Meeting My Friend) - June 2017
 
 #### 2018
-*   [**Ơn Chúa Qua Một Quãng Đường Đời**](https://github.com/devservice-ora/vn/blob/main/2018-On%20Chua%20Qua%20Mot%20Quang%20Duong%20Doi.pdf) — *Ơn Chúa Qua Một Quãng Đường Đời* (God's Grace Throughout a Lifetime) - 2018
+*   [**Ơn Chúa Qua Một Quãng Đường Đời**](https://github.com/devservice-ora/vn/blob/main/2018-On%20Chua%20Qua%20Mot%20Quang%20Duong%20Doi.pdf) — *Ơn Chúa Qua Một Quãng Đường Đời* (God's Grace on Life's Journey) - 2018
 *   [**Phản Ánh Niềm Tin và Hy Vọng**](https://github.com/devservice-ora/vn/blob/main/2018-Phan%20Anh%20Niem%20Tin%20va%20Hy%20Vong.pdf) — *Phản Ánh Niềm Tin và Hy Vọng* (Reflecting Faith and Hope) - 2018
 
 #### 2019
@@ -48,10 +48,10 @@ The files are structured chronologically and categorized by their publication co
 *   [**Bỏ Ngài Con Biết Theo Ai**](https://github.com/devservice-ora/vn/blob/main/2022-12-BTU-Bo%20Ngai%20Con%20Biet%20Theo%20Ai.pdf) — *Bỏ Ngài Con Biết Theo Ai* (Lord, to Whom Shall I Follow?) - December 2022
 
 #### 2023
-*   [**Đức Tin Trong Biến Cố Cuộc Đời**](https://github.com/devservice-ora/vn/blob/main/2023-DAC%20SAN%2035-Duc%20Tin%20Trong%20Bien%20Co%20Cuoc%20Doi.pdf) — *Đức Tin Trong Biến Cố Cuộc Đời* (Faith Amidst Life's Overwhelming Events - 35th Anniversary Special Issue) - 2023
+*   [**Đức Tin Trong Biến Cố Cuộc Đời**](https://github.com/devservice-ora/vn/blob/main/2023-DAC%20SAN%2035-Duc%20Tin%20Trong%20Bien%20Co%20Cuoc%20Doi.pdf) — *Đức Tin Trong Biến Cố Cuộc Đời* (Faith Amidst Life's Challenges - 35th Anniversary Special Issue) - 2023
 
 #### 2026
-*   [**Suy Ngẫm Về Lòng Sùng Đạo**](https://github.com/devservice-ora/vn/blob/main/2026-Suy_Ngam_Ve_Long_Sung_Dao.pdf) — Gemini Notebook Audio Overview of this [Reflections on Religious Devotion](https://drive.google.com/file/d/179qB26Bn016_wlrKqgUjCYUEUMvYKs2Q/view?usp=drive_link) - Suy ngẫm về hành trình đức tin và lòng sùng đạo qua các bài viết được lưu trữ và tổng kết qua tháng năm - November 2026
+*   [**Suy Ngẫm Về Lòng Sùng Đạo**](https://github.com/devservice-ora/vn/blob/main/2026-Suy_Ngam_Ve_Long_Sung_Dao.pdf) — Gemini Notebook Audio of [Reflections on Spiritual Quest](https://drive.google.com/file/d/179qB26Bn016_wlrKqgUjCYUEUMvYKs2Q/view?usp=drive_link) - Suy ngẫm về hành trình đức tin và lòng sùng đạo qua các bài viết được lưu trữ và tổng kết qua tháng năm - November 2026
 
 #### Memoirs with the Ca Đoàn Đồng Tâm Choir
 *   [**My Twenty Five Years Memoir - Ca Đoàn Đồng Tâm**](https://github.com/devservice-ora/vn/blob/main/My%20Twenty-Five%20Years%20Memoir.pdf) — *Ca Đoàn Đồng Tâm* Twenty Five Years - August 2009
